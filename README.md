@@ -10,41 +10,75 @@
   <br />
 
   <p>
-    Software Developer based in Germany specializing in desktop applications and performant industrial systems.
+    Software developer in Germany. I write everyday software and industrial
+    systems: Python backends, machine systems, Svelte frontends.
   </p>
 
   <br />
 </div>
 
-## Focus & Architecture
+## Focus
 
-Primary development revolves around client-side performance, local execution, and low-overhead software design.
+Architecture, performance, and local execution. I write Python and Rust myself;
+I use agents for C, Swift, and some frontend work. I prefer small native apps to
+web wrappers.
 
-- **Primary Stack:** Rust, Svelte, Tauri, Swift
-- **Focus Areas:** Local-first tools, desktop optimization
+- **Primary stack:** Python, Rust, TypeScript/Svelte, Tauri
+- **Also:** Wine/DXMT, Docker
 
-## Key Projects
+## Currently
+
+Maintaining **[Arknights-MacOS-Client](https://github.com/LuMiSxh/Arknights-MacOS-Client)**.
+It has real users, so it gets most of my time.
+
+**[Protogrid](https://github.com/LuMiSxh/protogrid)** is an early build. Thasia
+is done for now; a full Rust UI overhaul is planned, with no date yet.
+
+## Selected projects
 
 ### [Arknights-MacOS-Client](https://github.com/LuMiSxh/Arknights-MacOS-Client)
 
-A native macOS launcher for Apple Silicon, utilizing custom Wine and DXMT runtime configurations to run the official client efficiently.
+A native macOS launcher for the global PC client, running the official Windows
+build through a pinned Wine and DXMT runtime.
+
+I like playing the game on iPad, but I thought a mouse would be better. I would
+have used PlayCover if the native PC client had not launched two weeks earlier.
+If I were not such a cheapskate, I would have just bought CrossOver. I changed
+my mind and built the launcher instead.
 
 ### [Thasia](https://github.com/LuMiSxh/Thasia)
 
-A cross-platform manga converter and processor designed for organizing, editing, and packaging images locally as CBZ or EPUB.
+A cross-platform manga converter that turns image folders into clean CBZ or
+EPUB files. Rust does the processing; Tauri keeps the UI native.
+
+My manga downloader saved chapters as image folders, and my storage was getting
+full. I looked for a better format, found CBZ, and could not find a converter
+with partitioning, volume sizing and the other options I wanted. So I built one.
 
 ### [Kaigai](https://github.com/LuMiSxh/Kaigai)
 
-Local real-time speech detection and translation pipeline running Whisper models on-device for Japanese media streams.
+On-device live English subtitles for Japanese streams. VAD and Whisper run
+locally; nothing leaves the machine.
+
+I watch Tsunomaki Watame but still struggle with Japanese, and could not find a
+local tool.
+
+More:
+[typos](https://github.com/LuMiSxh/typos),
+[Arknights Runtime](https://github.com/LuMiSxh/Arknights-MacOS-Runtime).
 
 ---
 
-## Technical Background & Work
+## Background
 
-- **Professional:** Backend systems and data processing using Python and Rust.
-- **Personal Projects:** System-level programming in Rust, macOS integration via Swift.
-- **Design Philosophy:** Minimal external runtime dependencies, no forced cloud reliance, and efficient resource usage.
+- **Work:** Industrial IoT. Python backends and machine systems, Svelte
+  frontends for the machines, and Rust/Tauri apps.
+- **Personal:** Local-first tools, macOS and Wine work, performance and
+  packaging.
+- **What I avoid:** Cloud-only software, Electron apps, and marketing.
 
-## Contact & Issues
+## Contact
 
-For questions, bug reports, or feature requests regarding any repository, please open an issue in the respective project.
+For bugs, questions or feature requests, open an issue on the relevant
+repository. Everything else is best started on
+[GitHub](https://github.com/LuMiSxh).
