@@ -31,8 +31,6 @@ web wrappers.
 Maintaining **[Arknights-MacOS-Client](https://github.com/LuMiSxh/Arknights-MacOS-Client)**.
 It has real users, so it gets most of my time.
 
-Thasia is done for now; a full Rust UI overhaul is planned, with no date yet.
-
 ## Selected projects
 
 ### [Arknights-MacOS-Client](https://github.com/LuMiSxh/Arknights-MacOS-Client)
