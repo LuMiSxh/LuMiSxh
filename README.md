@@ -31,8 +31,7 @@ web wrappers.
 Maintaining **[Arknights-MacOS-Client](https://github.com/LuMiSxh/Arknights-MacOS-Client)**.
 It has real users, so it gets most of my time.
 
-**[Protogrid](https://github.com/LuMiSxh/protogrid)** is an early build. Thasia
-is done for now; a full Rust UI overhaul is planned, with no date yet.
+Thasia is done for now; a full Rust UI overhaul is planned, with no date yet.
 
 ## Selected projects
 
@@ -54,14 +53,6 @@ EPUB files. Rust does the processing; Tauri keeps the UI native.
 My manga downloader saved chapters as image folders, and my storage was getting
 full. I looked for a better format, found CBZ, and could not find a converter
 with partitioning, volume sizing and the other options I wanted. So I built one.
-
-### [Kaigai](https://github.com/LuMiSxh/Kaigai)
-
-On-device live English subtitles for Japanese streams. VAD and Whisper run
-locally; nothing leaves the machine.
-
-I watch Tsunomaki Watame but still struggle with Japanese, and could not find a
-local tool.
 
 More:
 [typos](https://github.com/LuMiSxh/typos),
